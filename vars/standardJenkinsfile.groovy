@@ -7,7 +7,7 @@ pipeline {
                 checkoutCode(scm)
             }
         }
-        stage('Build') {
+        stage('Build Modified Code') {
             steps {
                 echo "Starting Maven build"
                 buildMaven()
