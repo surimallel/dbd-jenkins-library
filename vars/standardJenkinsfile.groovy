@@ -11,7 +11,7 @@ pipeline {
         stage('Build') {
             steps {
                 echo "Starting Maven build"
-                build()
+                buildMaven()
             }
         }
     }
